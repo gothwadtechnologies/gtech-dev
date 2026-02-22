@@ -1,0 +1,8 @@
+{
+  "name": "Gothwad Technologies",
+  "description": "Modern Android-style enterprise management platform for Gothwad Technologies, featuring project tracking, app management, and team collaboration.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
